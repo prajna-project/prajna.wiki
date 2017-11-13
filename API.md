@@ -82,6 +82,7 @@ Report a prajna log message
 #### Arguments
 #### Returns
 #### Example
+
 ```javascript
 prajna.report({
     level: 'ERROR',
@@ -100,12 +101,51 @@ prajna.report({
 #### Returns
 #### Example
 
+```javascript
+prajna.moduleClick({
+    name: 'sample-click',
+    padding: {
+        key-first: 'padding info',
+        key-second: 'padding info'
+        // ...
+    }
+});
+```
+
 ### prajna.moduleView()
+
+Report after a page module being viewed
+
 #### Arguments
 #### Returns
 #### Example
 
+```javascript
+prajna.moduleView({
+    name: 'sample-view',
+    padding: {
+        key-first: 'padding info',
+        key-second: 'padding info'
+        // ...
+    }
+});
+```
+
 ### prajna.moduleEdit()
+
+Report edit event on page
+
 #### Arguments
 #### Returns
 #### Example
+
+```javascript
+prajna.moduleEdit({
+    name: 'sample-edit',
+    padding: {
+        key-first: 'padding info',
+        key-second: 'padding info'
+        // ...
+    }
+});
+```
