@@ -69,8 +69,8 @@ Request a page view message for current page
 
 ```javascript
 prajna.pageView({
-    key-first: 'padding',
-    key-second: 'padding'
+    key-first: 'padding info',
+    key-second: 'padding info'
     // ...
 });
 ```
@@ -87,10 +87,10 @@ prajna.report({
     level: 'ERROR',
     name: 'sample-error',
     padding: {
-        key-first: 'padding',
-        key-second: 'padding'
+        key-first: 'padding info',
+        key-second: 'padding info'
         // ...
-	},
+    },
     content: 'Reporting a prajna log message'
 });
 ```
