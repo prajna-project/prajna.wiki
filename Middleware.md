@@ -8,4 +8,4 @@ Known middleware for prajna, you may want to search npm with "prajna" to find mo
 
 Name and description | Stable | Downloads
 -------------------- | :---------: | ---------
-[prajna-dejavu](https://github.com/mtdp-diancan-f2e/prajna-dejavu) - A prajna middleware to group and replay prajna log messages  | ✓ | ![](https://img.shields.io/npm/dt/prajna-dejavu.svg?style=flat-square)
+[prajna-dejavu](https://github.com/mtdp-diancan-f2e/prajna-dejavu) - A prajna middleware to group and replay prajna log messages  |  | ![](https://img.shields.io/npm/dt/prajna-dejavu.svg?style=flat-square)

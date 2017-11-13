@@ -1,8 +1,11 @@
 ### Prajna.init(Object)
-Initailize a prajna instance.
+
+Initailize a prajna instance
+
 #### Arguments
 #### Returns
 #### Example
+
 ```javascript
 var prajna = Prajna.init({
     pageId: 'you-name-it',               // Unique page id
@@ -13,19 +16,25 @@ var prajna = Prajna.init({
 ```
 
 ### prajna.start()
-Start prajna service, after Initailizing the prajna instance.
+
+Start prajna service, after Initailizing the prajna instance
+
 #### Arguments
 #### Returns
 #### Example
+
 ```javascript
 prajna.start();
 ```
 
 ### prajna.set(Object)
-Set new prajna options.
+
+Set new prajna options
+
 #### Arguments
 #### Returns
 #### Example
+
 ```javascript
 prajna.set({
     pageId: 'new-page',    // [OPTIONAL] Unique page id
@@ -36,10 +45,13 @@ prajna.set({
 ```
 
 ### prajna.use(async Function)
-Use a prajna middleware function.
+
+Use a prajna middleware function
+
 #### Arguments
 #### Returns
 #### Example
+
 ```javascript
 prajna.use(async (ctx, next) => {
     // ...
@@ -48,10 +60,13 @@ prajna.use(async (ctx, next) => {
 ```
 
 ### prajna.pageView(Object)
+
 Request a page view message for current page
+
 #### Arguments
 #### Returns
 #### Example
+
 ```javascript
 prajna.pageView({
     key-first: 'padding',
@@ -60,10 +75,25 @@ prajna.pageView({
 });
 ```
 
-### prajna.report()
+### prajna.report(Object)
+
+Report a prajna log message
+
 #### Arguments
 #### Returns
 #### Example
+```javascript
+prajna.report({
+    level: 'ERROR',
+    name: 'sample-error',
+    padding: {
+        key-first: 'padding',
+        key-second: 'padding'
+        // ...
+	},
+    content: 'Reporting a prajna log message'
+});
+```
 
 ### prajna.moduleClick()
 #### Arguments
