@@ -1,10 +1,10 @@
-### Prajna.init(Object)
+## Prajna.init(Object)
 
 Initailize a prajna instance
 
-#### Arguments
-#### Returns
-#### Example
+### Arguments
+### Returns
+### Example
 
 ```javascript
 var prajna = Prajna.init({
@@ -15,25 +15,25 @@ var prajna = Prajna.init({
 });
 ```
 
-### prajna.start()
+## prajna.start()
 
 Start prajna service, after Initailizing the prajna instance
 
-#### Arguments
-#### Returns
-#### Example
+### Arguments
+### Returns
+### Example
 
 ```javascript
 prajna.start();
 ```
 
-### prajna.set(Object)
+## prajna.set(Object)
 
 Set new prajna options
 
-#### Arguments
-#### Returns
-#### Example
+### Arguments
+### Returns
+### Example
 
 ```javascript
 prajna.set({
@@ -44,13 +44,13 @@ prajna.set({
 });
 ```
 
-### prajna.use(async Function)
+## prajna.use(async Function)
 
 Use a prajna middleware function
 
-#### Arguments
-#### Returns
-#### Example
+### Arguments
+### Returns
+### Example
 
 ```javascript
 prajna.use(async (ctx, next) => {
@@ -59,13 +59,13 @@ prajna.use(async (ctx, next) => {
 });
 ```
 
-### prajna.pageView(Object)
+## prajna.pageView(Object)
 
 Request a page view message for current page
 
-#### Arguments
-#### Returns
-#### Example
+### Arguments
+### Returns
+### Example
 
 ```javascript
 prajna.pageView({
@@ -75,13 +75,13 @@ prajna.pageView({
 });
 ```
 
-### prajna.report(Object)
+## prajna.report(Object)
 
 Report a prajna log message
 
-#### Arguments
-#### Returns
-#### Example
+### Arguments
+### Returns
+### Example
 
 ```javascript
 prajna.report({
@@ -96,10 +96,13 @@ prajna.report({
 });
 ```
 
-### prajna.moduleClick()
-#### Arguments
-#### Returns
-#### Example
+## prajna.moduleClick()
+
+Report after a page module being viewed
+
+### Arguments
+### Returns
+### Example
 
 ```javascript
 prajna.moduleClick({
@@ -112,13 +115,13 @@ prajna.moduleClick({
 });
 ```
 
-### prajna.moduleView()
+## prajna.moduleView()
 
 Report after a page module being viewed
 
-#### Arguments
-#### Returns
-#### Example
+### Arguments
+### Returns
+### Example
 
 ```javascript
 prajna.moduleView({
@@ -131,13 +134,13 @@ prajna.moduleView({
 });
 ```
 
-### prajna.moduleEdit()
+## prajna.moduleEdit()
 
 Report edit event on page
 
-#### Arguments
-#### Returns
-#### Example
+### Arguments
+### Returns
+### Example
 
 ```javascript
 prajna.moduleEdit({
