@@ -1,17 +1,81 @@
-### Prajna.init()
+### Prajna.init(Object)
+Initailize a prajna instance.
+#### Arguments
+#### Returns
+#### Example
+```javascript
+var prajna = Prajna.init({
+    pageId: 'you-name-it',    // Unique page id
+	pageUrl: 'http://localhost:8080/'    // [OPTIONAL] Page initail url
+    channel: 'qrcode'    // [OPTIONAL] channel info
+    whitelist: [/bundle.js/]    // [OPTIONAL] regex match the reource or request
+});
+```
 
 ### prajna.start()
+Start prajna service, after Initailizing the prajna instance.
+#### Arguments
+#### Returns
+#### Example
+```javascript
+prajna.start();
+```
 
-### prajna.set()
+### prajna.set(Object)
+Set new prajna options.
+#### Arguments
+#### Returns
+#### Example
+```javascript
+prajna.set({
+    pageId: 'new-page',    // [OPTIONAL] Unique page id
+	pageUrl: 'http://localhost:8080/#/new'    // [OPTIONAL] Page initail url
+    channel: 'browser'    // [OPTIONAL] channel info
+    whitelist: [/new-bundle.js/]    // [OPTIONAL] regex match the reource or request
+});
+```
 
-### prajna.use()
+### prajna.use(async Function)
+Use a prajna middleware function.
+#### Arguments
+#### Returns
+#### Example
+```javascript
+prajna.use(async (ctx, next) => {
+    // ...
+    next();
+});
+```
 
-### prajna.pageView()
+### prajna.pageView(Object)
+Request a page view message for current page
+#### Arguments
+#### Returns
+#### Example
+```javascript
+prajna.pageView({
+    key-first: 'padding',
+    key-second: 'padding'
+    // ...
+});
+```
 
 ### prajna.report()
+#### Arguments
+#### Returns
+#### Example
 
 ### prajna.moduleClick()
+#### Arguments
+#### Returns
+#### Example
 
 ### prajna.moduleView()
+#### Arguments
+#### Returns
+#### Example
 
 ### prajna.moduleEdit()
+#### Arguments
+#### Returns
+#### Example
