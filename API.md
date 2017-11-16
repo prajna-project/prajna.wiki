@@ -105,13 +105,10 @@ Report after a page module being viewed
 ### Example
 
 ```javascript
-prajna.moduleClick({
-    name: 'sample-click',
-    padding: {
-        key-first: 'padding info',
-        key-second: 'padding info'
-        // ...
-    }
+prajna.moduleClick('sample-click', {
+    key-first: 'padding info',
+    key-second: 'padding info'
+    // ...
 });
 ```
 
@@ -124,13 +121,10 @@ Report after a page module being viewed
 ### Example
 
 ```javascript
-prajna.moduleView({
-    name: 'sample-view',
-    padding: {
-        key-first: 'padding info',
-        key-second: 'padding info'
-        // ...
-    }
+prajna.moduleView('sample-view', {
+    key-first: 'padding info',
+    key-second: 'padding info'
+    // ...
 });
 ```
 
@@ -143,12 +137,9 @@ Report edit event on page
 ### Example
 
 ```javascript
-prajna.moduleEdit({
-    name: 'sample-edit',
-    padding: {
-        key-first: 'padding info',
-        key-second: 'padding info'
-        // ...
-    }
+prajna.moduleEdit('sample-edit', {
+    key-first: 'padding info',
+    key-second: 'padding info'
+    // ...
 });
 ```
