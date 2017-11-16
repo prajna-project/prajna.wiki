@@ -11,7 +11,7 @@ var prajna = Prajna.init({
     pageId: 'you-name-it',               // Unique page id
     pageUrl: 'http://localhost:8080/'    // [OPTIONAL] Page initail url
     channel: 'qrcode'                    // [OPTIONAL] channel info
-    whitelist: [/bundle.js/]             // [OPTIONAL] regex match the reource or request
+    ignore: [/bundle.js/]                // [OPTIONAL] regex match the reource or request
 });
 ```
 
