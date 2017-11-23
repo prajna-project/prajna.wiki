@@ -11,7 +11,10 @@ var prajna = Prajna.init({
     pageId: 'you-name-it',               // Unique page id
     pageUrl: 'http://localhost:8080/'    // [OPTIONAL] Page initail url
     channel: 'qrcode'                    // [OPTIONAL] channel info
-    ignore: [/bundle.js/]                // [OPTIONAL] regex match the reource or request
+    ignore: {                            // [OPTIONAL] regex match the reource or request
+        resource: [/bundle.js/],
+        ajax: [/prajna.(51ping|dianping).com/]
+    }
 });
 ```
 
@@ -37,10 +40,13 @@ Set new prajna options
 
 ```javascript
 prajna.set({
-    pageId: 'new-page',    // [OPTIONAL] Unique page id
+    pageId: 'new-page',                       // [OPTIONAL] Unique page id
     pageUrl: 'http://localhost:8080/#/new'    // [OPTIONAL] Page initail url
-    channel: 'browser'    // [OPTIONAL] channel info
-    whitelist: [/new-bundle.js/]    // [OPTIONAL] regex match the reource or request
+    channel: 'browser'                        // [OPTIONAL] channel info
+    ignore: {                                 // [OPTIONAL] regex match the reource or request
+        resource: [/bundle.js/],
+        ajax: [/prajna.(51ping|dianping).com/]
+    }
 });
 ```
 
